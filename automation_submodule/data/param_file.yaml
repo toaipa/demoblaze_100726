@@ -1,0 +1,4 @@
+Web_Demoblaze:
+  pullCode: "true"
+  testSuite: "product.robot"
+  testcases: ""
